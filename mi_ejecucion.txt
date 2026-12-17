@@ -10,6 +10,7 @@ printf 'Job id: %s\n' "$id"
 Job id: 3
 
 4. La salida obtenida al consultar el estado del trabajo.
+squeue -u "$USER"
 JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
     3  docencia    blast      hpc PD       0:00      1 (None)
 
