@@ -1,0 +1,20 @@
+1. El nombre del script ejecutado.
+02-blast.sbatch
+
+2. El comando utilizado para enviarlo a la cola.
+sbatch --parsable 02-blast.sbatch
+
+3. El identificador del trabajo.
+id=$(sbatch --parsable 02-blast.sbatch)
+printf 'Job id: %s\n' "$id"
+Job id: 3
+
+4. La salida obtenida al consultar el estado del trabajo.
+JOBID PARTITION     NAME     USER ST       TIME  NODES NODELIST(REASON)
+    3  docencia    blast      hpc PD       0:00      1 (None)
+
+5. El contenido de la salida generada por el trabajo.
+cat ./resultados/hits-3.tsv 
+
+consulta_docente        referencia_objetivo     100.000 180     1.24e-93        325
+consulta_docente        referencia_objetivo     100.000 12      0.020   22.9
